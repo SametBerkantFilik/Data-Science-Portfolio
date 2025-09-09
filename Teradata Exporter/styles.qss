@@ -1,0 +1,113 @@
+QWidget {
+  background-color: #eff1f3; /* Ana arkaplan, saf beyaz değil */
+  color: #0e1011; /* Metin rengi, saf siyah değil */
+  font-family: "Segoe UI", "Calibri", "sans-serif";
+  font-size: 9pt;
+}
+
+QMainWindow,
+QDialog {
+  background-color: #f8f9fa; /* Pencere ana gövdesi için biraz daha açık bir ton */
+}
+
+QGroupBox {
+  font-weight: 600; /* Daha belirgin başlıklar için yarı-kalın */
+  border: 1px solid #d6d8da;
+  border-radius: 4px;
+  margin-top: 15px;
+}
+
+QGroupBox::title {
+  subcontrol-origin: margin;
+  subcontrol-position: top left;
+  padding: 0 5px;
+  left: 10px;
+  background-color: #f8f9fa; /* Başlığın arkaplanı, çerçeveyi düzgün kesmesi için */
+}
+
+QLabel {
+  background-color: transparent;
+}
+
+QLineEdit,
+QTextEdit,
+QListView,
+QListWidget {
+  background-color: #ffffff;
+  border: 1px solid #c2c4c6;
+  border-radius: 2px;
+  padding: 6px;
+}
+
+QLineEdit:hover,
+QTextEdit:hover,
+QListView:hover,
+QListWidget:hover {
+  border: 1px solid #0078d4; /* Hover durumunda Microsoft mavisi kenarlık */
+}
+
+QLineEdit:focus,
+QTextEdit:focus,
+QListView:focus,
+QListWidget:focus {
+  border: 2px solid #0078d4; /* Odaklanma durumunda daha belirgin kenarlık */
+  padding: 5px; /* 2px kenarlık için padding ayarı */
+}
+
+QListWidget::item:selected {
+  background-color: #cde6f7; /* Seçim arkaplanı (açık mavi) */
+  color: #0e1011; /* Seçili metin rengi (koyu) */
+  border: none;
+}
+
+QPushButton {
+  background-color: #ffffff;
+  border: 1px solid #c2c4c6;
+  border-radius: 3px;
+  padding: 6px 15px;
+  font-weight: 500;
+}
+
+/* Ana "default" buton (örn. Bağlan) biraz daha belirgin olsun */
+QPushButton:default {
+  border: 1px solid #0078d4;
+  background-color: #f0f6fc;
+}
+
+QPushButton:hover {
+  background-color: #f8f9fa;
+  border-color: #0078d4;
+}
+
+QPushButton:pressed {
+  background-color: #e5e7e9;
+  border-color: #005a9e; /* Tıklanma anında daha koyu mavi */
+}
+
+QPushButton:disabled {
+  background-color: #e5e7e9;
+  color: #a1a3a5;
+  border-color: #d6d8da;
+}
+
+QProgressBar {
+  border: 1px solid #c2c4c6;
+  border-radius: 3px;
+  text-align: center;
+  background-color: #ffffff;
+  color: #0e1011;
+}
+
+QProgressBar::chunk {
+  background-color: #0078d4;
+  border-radius: 2px;
+}
+
+QRadioButton::indicator {
+  width: 14px;
+  height: 14px;
+}
+
+QMessageBox {
+  background-color: #f8f9fa;
+}
